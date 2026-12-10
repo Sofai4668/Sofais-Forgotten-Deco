@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:random_block",
+    "blocks": [
+      "minecraft:red_shrub",
+      "sofai_fd:orange_shrub",
+      "sofai_fd:yellow_shrub"
+    ]
+  }
+}

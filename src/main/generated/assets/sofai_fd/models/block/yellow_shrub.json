@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "sofai_fd:block/yellow_shrub"
+  }
+}

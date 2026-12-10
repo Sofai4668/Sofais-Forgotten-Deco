@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "sofai_fd:stone_wall",
+    "sofai_fd:cracked_stone_brick_wall",
+    "sofai_fd:smooth_stone_wall",
+    "sofai_fd:polished_granite_wall",
+    "sofai_fd:polished_diorite_wall",
+    "sofai_fd:polished_andesite_wall",
+    "sofai_fd:deepslate_wall",
+    "sofai_fd:cracked_deepslate_brick_wall",
+    "sofai_fd:cracked_deepslate_tile_wall",
+    "sofai_fd:packed_mud_wall",
+    "sofai_fd:smooth_sandstone_wall",
+    "sofai_fd:cut_sandstone_wall",
+    "sofai_fd:smooth_red_sandstone_wall",
+    "sofai_fd:cut_red_sandstone_wall"
+  ]
+}

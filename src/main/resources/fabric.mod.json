@@ -22,9 +22,6 @@
 			"net._sofai.fd.SofaiSForgottenDecoDataGenerator"
 		]
 	},
-	"mixins": [
-		"sofai_fd.mixins.json"
-	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
 		"minecraft": "~26.4",
