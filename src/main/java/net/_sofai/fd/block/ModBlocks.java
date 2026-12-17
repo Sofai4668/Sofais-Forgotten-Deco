@@ -141,9 +141,9 @@ public class ModBlocks {
             output.insertAfter(Items.CRACKED_STONE_BRICKS, CRACKED_STONE_BRICK_STAIRS, CRACKED_STONE_BRICK_SLAB, CRACKED_STONE_BRICK_WALL);
             output.insertAfter(Items.SMOOTH_STONE, SMOOTH_STONE_STAIRS);
             output.insertAfter(Items.SMOOTH_STONE_SLAB, SMOOTH_STONE_WALL);
-            output.insertAfter(Items.POLISHED_GRANITE_STAIRS, POLISHED_GRANITE_WALL);
-            output.insertAfter(Items.POLISHED_DIORITE_STAIRS, POLISHED_DIORITE_WALL);
-            output.insertAfter(Items.POLISHED_ANDESITE_STAIRS, POLISHED_ANDESITE_WALL);
+            output.insertAfter(Items.POLISHED_GRANITE_SLAB, POLISHED_GRANITE_WALL);
+            output.insertAfter(Items.POLISHED_DIORITE_SLAB, POLISHED_DIORITE_WALL);
+            output.insertAfter(Items.POLISHED_ANDESITE_SLAB, POLISHED_ANDESITE_WALL);
             output.insertAfter(Items.DEEPSLATE, DEEPSLATE_STAIRS, DEEPSLATE_SLAB, DEEPSLATE_WALL);
             output.insertAfter(Items.CRACKED_DEEPSLATE_BRICKS, CRACKED_DEEPSLATE_BRICK_STAIRS, CRACKED_DEEPSLATE_BRICK_SLAB, CRACKED_DEEPSLATE_BRICK_WALL);
             output.insertAfter(Items.CRACKED_DEEPSLATE_TILES, CRACKED_DEEPSLATE_TILE_STAIRS, CRACKED_DEEPSLATE_TILE_SLAB, CRACKED_DEEPSLATE_TILE_WALL);
@@ -156,5 +156,8 @@ public class ModBlocks {
             output.insertAfter(Items.CUT_RED_SANDSTONE_SLAB, CUT_RED_SANDSTONE_WALL);
 
         });
+    }
+    public static ResourceKey<Block> getRK(Block block) {
+        return BuiltInRegistries.BLOCK.getResourceKey(block).get();
     }
 }

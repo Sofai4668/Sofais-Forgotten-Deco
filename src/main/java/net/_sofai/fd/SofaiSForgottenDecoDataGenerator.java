@@ -1,6 +1,7 @@
 package net._sofai.fd;
 
 import net._sofai.fd.datagen.ModBlockLootTableProvider;
+import net._sofai.fd.datagen.ModBlockTagsProvider;
 import net._sofai.fd.datagen.ModModelProvider;
 import net._sofai.fd.datagen.ModRecipeProvider;
 import net._sofai.fd.worldgen.ModFeature;
@@ -18,6 +19,7 @@ public class SofaiSForgottenDecoDataGenerator implements DataGeneratorEntrypoint
 		pack.addProvider(ModModelProvider::new);
 		pack.addProvider(ModBlockLootTableProvider::new);
 		pack.addProvider(ModRecipeProvider::new);
+		pack.addProvider(ModBlockTagsProvider::new);
 	}
 
 	@Override
