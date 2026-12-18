@@ -80,6 +80,14 @@ public class ModModelProvider extends FabricModelProvider {
         blockModelGenerators.family(Blocks.CUT_RED_SANDSTONE)
                 .stairs(ModBlocks.CUT_RED_SANDSTONE_STAIRS)
         ;
+
+        blockModelGenerators.family(ModBlocks.POLISHED_BRICKS)
+        ;
+        blockModelGenerators.family(ModBlocks.BIG_BRICKS)
+        ;
+        blockModelGenerators.family(ModBlocks.POLISHED_BIG_BRICKS)
+        ;
+        blockModelGenerators.createTrivialCube(ModBlocks.CHISELED_BRICKS);
     }
 
     @Override

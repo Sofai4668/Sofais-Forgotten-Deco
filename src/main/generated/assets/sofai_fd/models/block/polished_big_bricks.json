@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "sofai_fd:block/polished_big_bricks"
+  }
+}

@@ -112,6 +112,16 @@ public class ModBlocks {
     public static final Block CUT_RED_SANDSTONE_WALL = registerBlock("cut_red_sandstone_wall",
             properties -> new WallBlock(properties.mapColor(MapColor.COLOR_ORANGE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(0.8F)));
 
+
+    public static final Block POLISHED_BRICKS = registerBlock("polished_bricks",
+            properties -> new Block(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block BIG_BRICKS = registerBlock("big_bricks",
+            properties -> new Block(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block POLISHED_BIG_BRICKS = registerBlock("polished_big_bricks",
+            properties -> new Block(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block CHISELED_BRICKS = registerBlock("chiseled_bricks",
+            properties -> new Block(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+
     private static Block registerBlock(String name, Function<BlockBehaviour.Properties, Block> function) {
         Block toRegister = function.apply(BlockBehaviour.Properties.of().setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(SofaiSForgottenDeco.MOD_ID, name))));
         registerBlockItem(name, toRegister);
@@ -155,6 +165,8 @@ public class ModBlocks {
             output.insertAfter(Items.CUT_RED_SANDSTONE, CUT_RED_SANDSTONE_STAIRS);
             output.insertAfter(Items.CUT_RED_SANDSTONE_SLAB, CUT_RED_SANDSTONE_WALL);
 
+            output.insertBefore(Items.BRICKS, POLISHED_BRICKS, BIG_BRICKS, POLISHED_BIG_BRICKS);
+            output.insertAfter(Items.BRICK_WALL, CHISELED_BRICKS);
         });
     }
     public static ResourceKey<Block> getRK(Block block) {
