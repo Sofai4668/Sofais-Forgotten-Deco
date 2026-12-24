@@ -1,3 +1,7 @@
 {
-  "values": []
+  "values": [
+    "sofai_fd:stone_wall",
+    "sofai_fd:smooth_stone_stairs",
+    "sofai_fd:smooth_stone_wall"
+  ]
 }

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "sofai_fd:block/smooth_stone_stairs",
+    "side": "sofai_fd:block/smooth_stone_stairs",
+    "top": "sofai_fd:block/smooth_stone_stairs"
+  }
+}

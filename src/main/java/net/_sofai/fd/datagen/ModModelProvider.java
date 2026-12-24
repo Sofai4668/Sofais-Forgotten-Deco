@@ -30,10 +30,7 @@ public class ModModelProvider extends FabricModelProvider {
 
         blockModelGenerators.family(Blocks.STONE).wall(ModBlocks.STONE_WALL);
 
-        blockModelGenerators.family(Blocks.SMOOTH_STONE)
-                .stairs(ModBlocks.SMOOTH_STONE_STAIRS)
-                .wall(ModBlocks.SMOOTH_STONE_WALL)
-        ;
+
         blockModelGenerators.family(Blocks.CRACKED_STONE_BRICKS)
                 .stairs(ModBlocks.CRACKED_STONE_BRICK_STAIRS)
                 .slab(ModBlocks.CRACKED_STONE_BRICK_SLAB)
