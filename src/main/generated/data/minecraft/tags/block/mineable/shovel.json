@@ -1,3 +1,6 @@
 {
-  "values": []
+  "values": [
+    "sofai_fd:gravel_path",
+    "sofai_fd:gravel_farmland"
+  ]
 }

@@ -1,3 +1,13 @@
 {
-  "values": []
+  "values": [
+    "sofai_fd:smooth_stone_stairs",
+    "sofai_fd:cracked_stone_brick_stairs",
+    "sofai_fd:deepslate_stairs",
+    "sofai_fd:cracked_deepslate_brick_stairs",
+    "sofai_fd:cracked_deepslate_tile_stairs",
+    "sofai_fd:smooth_stone_stairs",
+    "sofai_fd:packed_mud_stairs",
+    "sofai_fd:cut_sandstone_stairs",
+    "sofai_fd:cut_red_sandstone_stairs"
+  ]
 }

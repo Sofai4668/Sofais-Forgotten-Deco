@@ -20,6 +20,32 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.STONE_WALL))
                 .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_STAIRS))
                 .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_BRICK_WALL))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_TILE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_ANDESITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_DIORITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_GRANITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.PACKED_MUD_WALL))
+                .add(ModBlocks.getRK(ModBlocks.SMOOTH_SANDSTONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.SMOOTH_RED_SANDSTONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.CUT_SANDSTONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.CUT_RED_SANDSTONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_STONE_BRICK_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_BRICK_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_TILE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.PACKED_MUD_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_SANDSTONE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_RED_SANDSTONE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_STONE_BRICK_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_BRICK_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_TILE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.PACKED_MUD_SLAB))
         ;
         tag(BlockTags.MINEABLE_WITH_AXE)
         ;
@@ -32,6 +58,8 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.YELLOW_MOSS_CARPET))
         ;
         tag(BlockTags.MINEABLE_WITH_SHOVEL)
+                .add(ModBlocks.getRK(ModBlocks.GRAVEL_PATH))
+                .add(ModBlocks.getRK(ModBlocks.GRAVEL_FARMLAND))
         ;
 
 
@@ -91,15 +119,26 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.ORANGE_MOSS_BLOCK))
                 .add(ModBlocks.getRK(ModBlocks.YELLOW_MOSS_BLOCK))
         ;
+        tag(BlockTags.ENCHANTMENT_POWER_TRANSMITTER)
+                .add(ModBlocks.getRK(ModBlocks.ORANGE_SHRUB))
+                .add(ModBlocks.getRK(ModBlocks.YELLOW_SHRUB))
+        ;
         tag(BlockTags.COMBINATION_STEP_SOUND_BLOCKS)
                 .add(ModBlocks.getRK(ModBlocks.RED_MOSS_CARPET))
                 .add(ModBlocks.getRK(ModBlocks.ORANGE_MOSS_CARPET))
                 .add(ModBlocks.getRK(ModBlocks.YELLOW_MOSS_CARPET))
         ;
-        tag(BlockTags.ENCHANTMENT_POWER_TRANSMITTER)
-                .add(ModBlocks.getRK(ModBlocks.ORANGE_SHRUB))
-                .add(ModBlocks.getRK(ModBlocks.YELLOW_SHRUB))
+
+        tag(BlockTags.SUPPORTS_VEGETATION)
+                .add(ModBlocks.getRK(ModBlocks.GRAVEL_FARMLAND))
         ;
+        tag(BlockTags.SUPPORTS_CROPS)
+                .add(ModBlocks.getRK(ModBlocks.GRAVEL_FARMLAND))
+        ;
+        tag(BlockTags.GROWS_CROPS)
+                .add(ModBlocks.getRK(ModBlocks.GRAVEL_FARMLAND))
+        ;
+
 
 
 
@@ -108,6 +147,7 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
                 .add(ModBlocks.getRK(ModBlocks.ORANGE_MOSS_BLOCK))
                 .add(ModBlocks.getRK(ModBlocks.YELLOW_MOSS_BLOCK))
         ;
+
         tag(BlockTags.DOORS)
         ;
         tag(BlockTags.MOB_INTERACTABLE_DOORS)
@@ -115,12 +155,39 @@ public class ModBlockTagsProvider extends FabricTagsProvider.BlockTagsProvider {
         tag(BlockTags.TRAPDOORS)
         ;
         tag(BlockTags.STAIRS)
+                .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_STONE_BRICK_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_BRICK_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_TILE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.PACKED_MUD_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_SANDSTONE_STAIRS))
+                .add(ModBlocks.getRK(ModBlocks.CUT_RED_SANDSTONE_STAIRS))
         ;
         tag(BlockTags.SLABS)
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_STONE_BRICK_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_BRICK_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_TILE_SLAB))
+                .add(ModBlocks.getRK(ModBlocks.PACKED_MUD_SLAB))
         ;
         tag(BlockTags.WALLS)
                 .add(ModBlocks.getRK(ModBlocks.STONE_WALL))
                 .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_STONE_BRICK_WALL))
+                .add(ModBlocks.getRK(ModBlocks.DEEPSLATE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_BRICK_WALL))
+                .add(ModBlocks.getRK(ModBlocks.CRACKED_DEEPSLATE_TILE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.SMOOTH_STONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_ANDESITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_DIORITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.POLISHED_GRANITE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.PACKED_MUD_WALL))
+                .add(ModBlocks.getRK(ModBlocks.SMOOTH_SANDSTONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.SMOOTH_RED_SANDSTONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.CUT_SANDSTONE_WALL))
+                .add(ModBlocks.getRK(ModBlocks.CUT_RED_SANDSTONE_WALL))
         ;
 
 

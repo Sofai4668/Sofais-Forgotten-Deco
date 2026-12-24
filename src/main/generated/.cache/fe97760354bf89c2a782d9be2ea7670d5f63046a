@@ -3,6 +3,7 @@ eeb575041e9274471b4378af698c6ba5b695496e data/minecraft/tags/block/blocks_motion
 88b3b17fcb958694fc6fad94892eb70e539900d8 data/minecraft/tags/block/combination_step_sound_blocks.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/doors.json
 930d351b564103966122515de5a41885016df89c data/minecraft/tags/block/enchantment_power_transmitter.json
+4cb1d397d10e977d9c65662bf871e0358c336ef0 data/minecraft/tags/block/grows_crops.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/incorrect_for_copper_tool.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/incorrect_for_diamond_tool.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/incorrect_for_gold_tool.json
@@ -12,8 +13,8 @@ eeb575041e9274471b4378af698c6ba5b695496e data/minecraft/tags/block/blocks_motion
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/incorrect_for_wooden_tool.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/mineable/axe.json
 ced6ca2f091ec6c50e159f802049daab7c3319d7 data/minecraft/tags/block/mineable/hoe.json
-91fc8b301ca3f0bae1957c004b4f97289ccb9946 data/minecraft/tags/block/mineable/pickaxe.json
-35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/mineable/shovel.json
+71a526c5d39a1b022c9c834b90c1b6f691134c24 data/minecraft/tags/block/mineable/pickaxe.json
+c76f45146313a485e28996b482bce0b39c593a8e data/minecraft/tags/block/mineable/shovel.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/mob_interactable_doors.json
 eeb575041e9274471b4378af698c6ba5b695496e data/minecraft/tags/block/moss_blocks.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/needs_diamond_tool.json
@@ -22,9 +23,11 @@ eeb575041e9274471b4378af698c6ba5b695496e data/minecraft/tags/block/moss_blocks.j
 930d351b564103966122515de5a41885016df89c data/minecraft/tags/block/replaceable.json
 b1d4b5c86c9c3796183733e57e8056a77f70065f data/minecraft/tags/block/replaceable_by_mushrooms.json
 88b3b17fcb958694fc6fad94892eb70e539900d8 data/minecraft/tags/block/replaceable_by_trees.json
-35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/slabs.json
+b949785b8a3f3ff59f02834e00c844acaf373474 data/minecraft/tags/block/slabs.json
 eeb575041e9274471b4378af698c6ba5b695496e data/minecraft/tags/block/sniffer_diggable_block.json
-35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/stairs.json
+e6f6ffea08ab30a37cde86f51152761a963bd1f5 data/minecraft/tags/block/stairs.json
+4cb1d397d10e977d9c65662bf871e0358c336ef0 data/minecraft/tags/block/supports_crops.json
+4cb1d397d10e977d9c65662bf871e0358c336ef0 data/minecraft/tags/block/supports_vegetation.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/trapdoors.json
-5c99ce5c250f7f0dd36905b250d3e95fa123fd0c data/minecraft/tags/block/walls.json
+d376817e27e7e0f0f449add703e295a299024575 data/minecraft/tags/block/walls.json
 b1d4b5c86c9c3796183733e57e8056a77f70065f data/minecraft/tags/block/washed_away_by_fluids.json
