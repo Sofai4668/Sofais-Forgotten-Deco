@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:h_shroom",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "translate": "Shroom Hint"
+  },
+  "width": 3
+}

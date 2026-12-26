@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:h_stone",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "translate": "Stone Hint"
+  },
+  "width": 3
+}

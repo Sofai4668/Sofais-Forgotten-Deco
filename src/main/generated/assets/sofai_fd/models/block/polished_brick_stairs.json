@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "sofai_fd:block/polished_bricks",
+    "side": "sofai_fd:block/polished_bricks",
+    "top": "sofai_fd:block/polished_bricks"
+  }
+}

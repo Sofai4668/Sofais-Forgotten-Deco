@@ -78,11 +78,39 @@ public class ModModelProvider extends FabricModelProvider {
                 .stairs(ModBlocks.CUT_RED_SANDSTONE_STAIRS)
         ;
 
+//original additions to blocksetssss
+
+
+        blockModelGenerators.family(ModBlocks.POLISHED_STONE_BRICKS)
+                .stairs(ModBlocks.POLISHED_STONE_BRICK_STAIRS)
+                .slab(ModBlocks.POLISHED_STONE_BRICK_SLAB)
+                .wall(ModBlocks.POLISHED_STONE_BRICK_WALL)
+        ;
+        blockModelGenerators.family(ModBlocks.STONE_TILES)
+                .stairs(ModBlocks.STONE_TILE_STAIRS)
+                .slab(ModBlocks.STONE_TILE_SLAB)
+                .wall(ModBlocks.STONE_TILE_WALL)
+        ;
+        //blockModelGenerators.copyModel(Blocks.DRIED_KELP_BLOCK, ModBlocks.CHISELED_STONE);
+        //blockModelGenerators.copyModel(Blocks.PURPUR_PILLAR, ModBlocks.STONE_PILLAR);
+
+
+
+
         blockModelGenerators.family(ModBlocks.POLISHED_BRICKS)
+                .stairs(ModBlocks.POLISHED_BRICK_STAIRS)
+                .slab(ModBlocks.POLISHED_BRICK_SLAB)
+                .wall(ModBlocks.POLISHED_BRICK_WALL)
         ;
         blockModelGenerators.family(ModBlocks.BIG_BRICKS)
+                .stairs(ModBlocks.BIG_BRICK_STAIRS)
+                .slab(ModBlocks.BIG_BRICK_SLAB)
+                .wall(ModBlocks.BIG_BRICK_WALL)
         ;
         blockModelGenerators.family(ModBlocks.POLISHED_BIG_BRICKS)
+                .stairs(ModBlocks.POLISHED_BIG_BRICK_STAIRS)
+                .slab(ModBlocks.POLISHED_BIG_BRICK_SLAB)
+                .wall(ModBlocks.POLISHED_BIG_BRICK_WALL)
         ;
         blockModelGenerators.createTrivialCube(ModBlocks.CHISELED_BRICKS);
     }

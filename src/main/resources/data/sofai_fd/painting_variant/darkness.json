@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:darkness",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "translate": "Darkness"
+  },
+  "width": 2
+}

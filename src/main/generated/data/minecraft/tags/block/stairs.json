@@ -8,6 +8,9 @@
     "sofai_fd:smooth_stone_stairs",
     "sofai_fd:packed_mud_stairs",
     "sofai_fd:cut_sandstone_stairs",
-    "sofai_fd:cut_red_sandstone_stairs"
+    "sofai_fd:cut_red_sandstone_stairs",
+    "sofai_fd:polished_brick_stairs",
+    "sofai_fd:big_brick_stairs",
+    "sofai_fd:polished_big_brick_stairs"
   ]
 }

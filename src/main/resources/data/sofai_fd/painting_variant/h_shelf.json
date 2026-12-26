@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:h_shelf",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "translate": "Shelf Hint"
+  },
+  "width": 3
+}

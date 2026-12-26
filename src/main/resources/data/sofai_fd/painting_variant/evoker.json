@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:evoker",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "translate": "Evoker"
+  },
+  "width": 2
+}

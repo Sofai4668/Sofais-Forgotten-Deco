@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:h_banner",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "translate": "Banner Hint"
+  },
+  "width": 3
+}

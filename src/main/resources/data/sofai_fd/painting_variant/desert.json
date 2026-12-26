@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:desert",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 4,
+  "title": {
+    "color": "yellow",
+    "translate": "Desert"
+  },
+  "width": 2
+}

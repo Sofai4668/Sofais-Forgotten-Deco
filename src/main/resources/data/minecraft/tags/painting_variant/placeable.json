@@ -1,0 +1,29 @@
+{
+  "replace": false,
+  "values": [
+    "sofai_fd:creeper",
+    "sofai_fd:creeper_head",
+    "sofai_fd:croc",
+    "sofai_fd:darkness",
+    "sofai_fd:desert",
+    "sofai_fd:evoker",
+    "sofai_fd:h_banner",
+    "sofai_fd:h_beacon",
+    "sofai_fd:h_doggy_dog_world",
+    "sofai_fd:h_key_golem",
+    "sofai_fd:h_light",
+    "sofai_fd:h_rain",
+    "sofai_fd:h_redstone",
+    "sofai_fd:h_sand",
+    "sofai_fd:h_shelf",
+    "sofai_fd:h_shroom",
+    "sofai_fd:island",
+    "sofai_fd:monstrosity",
+    "sofai_fd:mountain",
+    "sofai_fd:nature",
+    "sofai_fd:ocelot",
+    "sofai_fd:pillager",
+    "sofai_fd:sea",
+    "sofai_fd:skull"
+  ]
+}

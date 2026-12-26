@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:creeper_head",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 1,
+  "title": {
+    "color": "yellow",
+    "translate": "Creeper Head"
+  },
+  "width": 1
+}

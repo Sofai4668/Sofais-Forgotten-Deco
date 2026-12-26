@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "sofai_fd:block/big_brick_slab"
+    },
+    "type=double": {
+      "model": "sofai_fd:block/big_bricks"
+    },
+    "type=top": {
+      "model": "sofai_fd:block/big_brick_slab_top"
+    }
+  }
+}

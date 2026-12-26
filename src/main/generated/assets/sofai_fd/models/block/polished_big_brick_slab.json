@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "sofai_fd:block/polished_big_bricks",
+    "side": "sofai_fd:block/polished_big_bricks",
+    "top": "sofai_fd:block/polished_big_bricks"
+  }
+}

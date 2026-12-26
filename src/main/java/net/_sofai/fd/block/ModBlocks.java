@@ -112,13 +112,63 @@ public class ModBlocks {
     public static final Block CUT_RED_SANDSTONE_WALL = registerBlock("cut_red_sandstone_wall",
             properties -> new WallBlock(properties.mapColor(MapColor.COLOR_ORANGE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(0.8F)));
 
+//original additions to blocksetssss
+
+    public static final Block POLISHED_STONE_BRICKS = registerBlock("polished_stone_bricks",
+            properties -> new Block(properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
+    public static final Block POLISHED_STONE_BRICK_STAIRS = registerBlock("polished_stone_brick_stairs",
+            properties -> new StairBlock(ModBlocks.POLISHED_STONE_BRICKS.defaultBlockState(),properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
+    public static final Block POLISHED_STONE_BRICK_SLAB = registerBlock("polished_stone_brick_slab",
+            properties -> new SlabBlock(properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
+    public static final Block POLISHED_STONE_BRICK_WALL = registerBlock("polished_stone_brick_wall",
+            properties -> new WallBlock(properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
+
+    public static final Block STONE_TILES = registerBlock("stone_tiles",
+            properties -> new Block(properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
+    public static final Block STONE_TILE_STAIRS = registerBlock("stone_tile_stairs",
+            properties -> new StairBlock(ModBlocks.STONE_TILES.defaultBlockState(),properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
+    public static final Block STONE_TILE_SLAB = registerBlock("stone_tile_slab",
+            properties -> new SlabBlock(properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
+    public static final Block STONE_TILE_WALL = registerBlock("stone_tile_wall",
+            properties -> new WallBlock(properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
+
+    public static final Block CHISELED_STONE = registerBlock("chiseled_stone",
+            properties -> new Block(properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
+
+    public static final Block STONE_PILLAR = registerBlock("stone_pillar",
+            properties -> new RotatedPillarBlock(properties.mapColor(MapColor.STONE).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(1.5F, 6.0F)));
+
+
+
+
 
     public static final Block POLISHED_BRICKS = registerBlock("polished_bricks",
             properties -> new Block(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block POLISHED_BRICK_STAIRS = registerBlock("polished_brick_stairs",
+            properties -> new StairBlock(ModBlocks.POLISHED_BRICKS.defaultBlockState(),properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block POLISHED_BRICK_SLAB = registerBlock("polished_brick_slab",
+            properties -> new SlabBlock(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block POLISHED_BRICK_WALL = registerBlock("polished_brick_wall",
+            properties -> new WallBlock(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    
     public static final Block BIG_BRICKS = registerBlock("big_bricks",
             properties -> new Block(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block BIG_BRICK_STAIRS = registerBlock("big_brick_stairs",
+            properties -> new StairBlock(ModBlocks.BIG_BRICKS.defaultBlockState(),properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block BIG_BRICK_SLAB = registerBlock("big_brick_slab",
+            properties -> new SlabBlock(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block BIG_BRICK_WALL = registerBlock("big_brick_wall",
+            properties -> new WallBlock(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+
     public static final Block POLISHED_BIG_BRICKS = registerBlock("polished_big_bricks",
             properties -> new Block(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block POLISHED_BIG_BRICK_STAIRS = registerBlock("polished_big_brick_stairs",
+            properties -> new StairBlock(ModBlocks.POLISHED_BIG_BRICKS.defaultBlockState(),properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block POLISHED_BIG_BRICK_SLAB = registerBlock("polished_big_brick_slab",
+            properties -> new SlabBlock(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+    public static final Block POLISHED_BIG_BRICK_WALL = registerBlock("polished_big_brick_wall",
+            properties -> new WallBlock(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
+
     public static final Block CHISELED_BRICKS = registerBlock("chiseled_bricks",
             properties -> new Block(properties.mapColor(MapColor.COLOR_RED).instrument(NoteBlockInstrument.BASEDRUM).requiresCorrectToolForDrops().strength(2.0F, 6.0F)));
 
@@ -165,7 +215,9 @@ public class ModBlocks {
             output.insertAfter(Items.CUT_RED_SANDSTONE, CUT_RED_SANDSTONE_STAIRS);
             output.insertAfter(Items.CUT_RED_SANDSTONE_SLAB, CUT_RED_SANDSTONE_WALL);
 
-            output.insertBefore(Items.BRICKS, POLISHED_BRICKS, BIG_BRICKS, POLISHED_BIG_BRICKS);
+            output.insertBefore(Items.STONE_BRICK_WALL, POLISHED_STONE_BRICKS, POLISHED_STONE_BRICK_STAIRS, POLISHED_STONE_BRICK_SLAB, POLISHED_STONE_BRICK_WALL, STONE_TILES, STONE_TILE_STAIRS, STONE_TILE_SLAB, STONE_TILE_WALL, CHISELED_STONE, STONE_PILLAR);
+
+            output.insertBefore(Items.BRICKS, POLISHED_BRICKS, POLISHED_BRICK_STAIRS, POLISHED_BRICK_SLAB, POLISHED_BRICK_WALL, BIG_BRICKS, BIG_BRICK_STAIRS, BIG_BRICK_SLAB, BIG_BRICK_WALL, POLISHED_BIG_BRICKS, POLISHED_BIG_BRICK_STAIRS, POLISHED_BIG_BRICK_SLAB, POLISHED_BIG_BRICK_WALL);
             output.insertAfter(Items.BRICK_WALL, CHISELED_BRICKS);
         });
     }

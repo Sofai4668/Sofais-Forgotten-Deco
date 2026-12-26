@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "sofai_fd:block/stone_tile_slab"
+    },
+    "type=double": {
+      "model": "sofai_fd:block/stone_tiles"
+    },
+    "type=top": {
+      "model": "sofai_fd:block/stone_tile_slab_top"
+    }
+  }
+}

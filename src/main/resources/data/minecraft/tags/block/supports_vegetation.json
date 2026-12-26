@@ -1,0 +1,13 @@
+{
+  "values": [
+    "sofai_fd:gravel_farmland",
+    "#minecraft:leaves",
+    "minecraft:clay",
+    "minecraft:gravel",
+    "minecraft:suspicious_gravel",
+    "minecraft:soul_soil",
+    "minecraft:soul_sand",
+    "minecraft:snow_block",
+    "minecraft:powder_snow"
+  ]
+}

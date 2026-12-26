@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:h_beacon",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "translate": "Lighthouse Hint"
+  },
+  "width": 3
+}

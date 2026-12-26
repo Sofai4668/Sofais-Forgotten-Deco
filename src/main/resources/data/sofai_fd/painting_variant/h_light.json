@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:h_light",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 3,
+  "title": {
+    "color": "yellow",
+    "translate": "Light Hint"
+  },
+  "width": 3
+}

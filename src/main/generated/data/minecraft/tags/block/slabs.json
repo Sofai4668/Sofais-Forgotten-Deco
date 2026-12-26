@@ -4,6 +4,9 @@
     "sofai_fd:deepslate_slab",
     "sofai_fd:cracked_deepslate_brick_slab",
     "sofai_fd:cracked_deepslate_tile_slab",
-    "sofai_fd:packed_mud_slab"
+    "sofai_fd:packed_mud_slab",
+    "sofai_fd:polished_brick_slab",
+    "sofai_fd:big_brick_slab",
+    "sofai_fd:polished_big_brick_slab"
   ]
 }

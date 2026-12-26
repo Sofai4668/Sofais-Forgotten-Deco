@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:monstrosity",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 1,
+  "title": {
+    "color": "yellow",
+    "translate": "Monstrosity"
+  },
+  "width": 2
+}

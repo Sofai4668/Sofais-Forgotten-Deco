@@ -1,0 +1,13 @@
+{
+  "asset_id": "sofai_fd:croc",
+  "author": {
+    "color": "gray",
+    "text": "Unknown"
+  },
+  "height": 2,
+  "title": {
+    "color": "yellow",
+    "translate": "Croc"
+  },
+  "width": 2
+}
