@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "hanging=false,powered=false": {
+      "model": "sofai_fd:block/redstone_lantern_off"
+    },
+    "hanging=true,powered=false": {
+      "model": "sofai_fd:block/redstone_lantern_hanging_off"
+    },
+    "hanging=false,powered=true": {
+      "model": "sofai_fd:block/redstone_lantern_on"
+    },
+    "hanging=true,powered=true": {
+      "model": "sofai_fd:block/redstone_lantern_hanging_on"
+    }
+  }
+}

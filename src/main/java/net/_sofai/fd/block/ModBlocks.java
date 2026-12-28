@@ -1,6 +1,7 @@
 package net._sofai.fd.block;
 
 import net._sofai.fd.SofaiSForgottenDeco;
+import net._sofai.fd.block.custom.RedstoneLanternBlock;
 import net._sofai.fd.worldgen.ModFeature;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
@@ -16,6 +17,7 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -50,6 +52,9 @@ public class ModBlocks {
             properties -> new PathBlock(Blocks.GRAVEL, properties.mapColor(MapColor.STONE).strength(0.6F).sound(BlockSoundSets.GRAVEL).isSuffocating(Blocks::always)));
     public static final Block GRAVEL_FARMLAND = registerBlock("gravel_farmland",
             properties -> new FarmlandBlock(Blocks.GRAVEL, properties.mapColor(MapColor.STONE).randomTicks().strength(0.6F).sound(BlockSoundSets.GRAVEL).isSuffocating(Blocks::always)));
+    public static final Block REDSTONE_LANTERN = registerBlock("redstone_lantern",
+            properties -> new RedstoneLanternBlock(properties.mapColor(MapColor.METAL).forceSolidOn().strength(3.5F).sound(BlockSoundSets.LANTERN).lightLevel((BlockState state) -> state.getValue(RedstoneLanternBlock.POWERED) ? 12 : 0).noOcclusion().pushReaction(PushReaction.POPPED)));
+
 
     //missing variants from vanilla
     public static final Block STONE_WALL = registerBlock("stone_wall",

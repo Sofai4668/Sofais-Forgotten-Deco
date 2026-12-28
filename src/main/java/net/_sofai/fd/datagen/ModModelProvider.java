@@ -91,8 +91,8 @@ public class ModModelProvider extends FabricModelProvider {
                 .slab(ModBlocks.STONE_TILE_SLAB)
                 .wall(ModBlocks.STONE_TILE_WALL)
         ;
-        //blockModelGenerators.copyModel(Blocks.DRIED_KELP_BLOCK, ModBlocks.CHISELED_STONE);
-        //blockModelGenerators.copyModel(Blocks.PURPUR_PILLAR, ModBlocks.STONE_PILLAR);
+        blockModelGenerators.createTrivialBlock(ModBlocks.CHISELED_STONE, TexturedModel.COLUMN);
+        blockModelGenerators.createAxisAlignedPillarBlock(ModBlocks.STONE_PILLAR, TexturedModel.COLUMN);
 
 
 
