@@ -67,7 +67,6 @@ public class RedstoneLanternBlock extends LanternBlock {
 
     @Override
     protected int getDirectSignal(final BlockState state, final BlockGetter level, final BlockPos pos, final Direction direction) {
-        // Strong power strongly powers the solid block 1 block away, allowing it to power redstone 2 blocks away
         return this.getSignal(state, level, pos, direction);
     }
 
